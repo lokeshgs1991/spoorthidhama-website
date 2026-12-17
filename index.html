@@ -1,0 +1,1054 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Home – Spoorthidhama Charitable Trust (R)</title>
+
+  <meta name="description" content="Spoorthidhama Charitable Trust provides compassionate care, shelter, nutrition, medical support and education for elderly people and underprivileged children in Bangalore and Tumakuru.">
+
+  <meta name="theme-color" content="#14532d">
+
+  <link rel="stylesheet" href="style.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    /* ===================================
+       BANNER HEADER + ATTACHED BOTTOM-RIGHT NAV
+    =================================== */
+
+    .banner-header {
+      position: relative;
+      width: 100%;
+      background: #0b6e35;
+      box-shadow: 0 3px 15px rgba(0, 0, 0, 0.08);
+      z-index: 1000;
+      display: block;
+      min-height: 0;
+    }
+
+    .banner-header .main-nav {
+      width: 100%;
+      background: #14532d;
+      padding: 0;
+      margin: 0;
+      border-top: 2px solid #f5d58a;
+    }
+
+    .banner-header .nav-inner {
+      display: flex;
+      justify-content: flex-end;
+      align-items: center;
+      min-height: 38px;
+      position: relative;
+    }
+
+    .banner-header .nav-links {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      background: transparent;
+      padding: 4px 0;
+      border-radius: 0;
+    }
+
+    .banner-header .nav-links a {
+      color: #ffffff;
+      font-weight: 600;
+      text-decoration: none;
+      text-transform: uppercase;
+      font-size: 12px;
+      line-height: 1;
+      letter-spacing: 0.4px;
+      padding: 7px 12px;
+      border-radius: 4px;
+      text-shadow: none;
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
+
+    .banner-header .nav-links a:hover,
+    .banner-header .nav-links a.active {
+      color: #fde047;
+      background: rgba(255, 255, 255, 0.14);
+    }
+
+    .banner-header .nav-links a.nav-cta {
+      background: #ea580c;
+      padding: 7px 14px;
+      border-radius: 4px;
+      color: #ffffff;
+      margin-left: 6px;
+    }
+
+    .banner-header .nav-links a.nav-cta:hover {
+      background: #c2410c;
+      color: #ffffff;
+    }
+
+    .banner-header .nav-toggle {
+      display: none;
+      background: transparent;
+      border: none;
+      cursor: pointer;
+      padding: 6px 8px;
+    }
+
+    .banner-header .nav-toggle span {
+      display: block;
+      width: 22px;
+      height: 2px;
+      background: #ffffff;
+      margin: 4px 0;
+    }
+
+    /* ===================================
+       BALANCED, FULL CONTENT LAYOUT
+    =================================== */
+
+    .hero-section {
+      padding: 44px 0 52px;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 0.95fr 1.05fr;
+      gap: 36px;
+      align-items: center;
+    }
+
+    .hero-media {
+      position: relative;
+    }
+
+    .hero-media img {
+      width: 100%;
+      height: auto;
+      max-height: 330px;
+      object-fit: cover;
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-lg);
+      border: 6px solid #fff;
+    }
+
+    .hero-content {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      overflow: visible;
+      max-height: none;
+    }
+
+    .hero-content .eyebrow {
+      font-size: 12px;
+      margin-bottom: 6px;
+    }
+
+    .hero-content h1 {
+      font-size: 32px;
+      line-height: 1.2;
+      margin: 0 0 12px;
+    }
+
+    .hero-content p {
+      font-size: 14.5px;
+      line-height: 1.6;
+      margin: 0 0 12px;
+    }
+
+    .hero-actions {
+      margin-top: 8px;
+      gap: 12px;
+    }
+
+    .hero-actions .btn {
+      padding: 10px 20px;
+      font-size: 13.5px;
+    }
+
+    /* 80G Banner */
+    .tax-banner {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 32px;
+      align-items: center;
+      padding: 28px 34px;
+    }
+
+    .tax-banner > div:first-child {
+      max-height: none;
+      overflow: visible;
+    }
+
+    .tax-banner h2 {
+      font-size: 24px;
+      line-height: 1.25;
+      margin: 0 0 10px;
+    }
+
+    .tax-banner p {
+      font-size: 14.5px;
+      line-height: 1.6;
+      margin: 0 0 16px;
+    }
+
+    .tax-banner .btn {
+      padding: 10px 20px;
+      font-size: 13.5px;
+    }
+
+    .tax-banner img {
+      width: 100%;
+      height: auto;
+      max-height: 250px;
+      object-fit: cover;
+      border-radius: var(--radius-md);
+    }
+
+    /* Temple Box */
+    .temple-box {
+      display: grid;
+      grid-template-columns: 0.92fr 1.08fr;
+      align-items: center;
+    }
+
+    .temple-box img {
+      width: 100%;
+      height: auto;
+      max-height: 300px;
+      object-fit: cover;
+    }
+
+    .temple-content {
+      padding: 28px 34px;
+      max-height: none;
+      overflow: visible;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .temple-content h2 {
+      font-size: 24px;
+      line-height: 1.25;
+      margin: 0 0 10px;
+    }
+
+    .temple-content p {
+      font-size: 14.5px;
+      line-height: 1.62;
+      margin: 0;
+    }
+
+    /* ===================================
+       FLOATING CENTER QR MODAL OVERLAY
+    =================================== */
+
+    .qr-modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 100000;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      background: rgba(7, 78, 37, 0.45);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+    }
+
+    .qr-modal-backdrop.open {
+      display: flex;
+    }
+
+    .qr-modal-card {
+      position: relative;
+      width: 100%;
+      max-width: 390px;
+      background: #ffffff;
+      border-radius: 18px;
+      padding: 28px 24px 24px;
+      box-shadow: 0 24px 60px rgba(15, 23, 42, 0.28);
+      border: 1px solid #e2e8f0;
+      text-align: center;
+      animation: qrPopIn 0.2s ease-out;
+    }
+
+    @keyframes qrPopIn {
+      from {
+        opacity: 0;
+        transform: scale(0.95);
+      }
+      to {
+        opacity: 1;
+        transform: scale(1);
+      }
+    }
+
+    .qr-modal-close {
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      width: 34px;
+      height: 34px;
+      border: none;
+      border-radius: 50%;
+      background: #f1f5f9;
+      color: #1e293b;
+      font-size: 20px;
+      line-height: 1;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: background-color 0.2s ease;
+    }
+
+    .qr-modal-close:hover {
+      background: #e2e8f0;
+    }
+
+    .qr-modal-card img {
+      max-width: 230px;
+      width: 100%;
+      height: auto;
+      margin: 0 auto 14px;
+      border-radius: 8px;
+      display: block;
+    }
+
+    .qr-modal-card p {
+      margin: 0;
+      font-size: 14px;
+      line-height: 1.5;
+      color: #1e293b;
+    }
+
+    .qr-modal-upi {
+      margin-top: 6px !important;
+      font-size: 13.5px !important;
+      color: #64748b !important;
+    }
+
+    .qr-modal-link {
+      display: inline-block;
+      margin-top: 14px;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: #0b6e35;
+      text-decoration: underline;
+    }
+
+    /* ===================================
+       COMPACT FOOTER (ALL DETAILS KEPT)
+    =================================== */
+
+    .site-footer {
+      background: #131c18;
+      color: #cbd5e1;
+      padding-top: 28px;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.45fr 0.85fr 1.1fr;
+      gap: 24px;
+      padding-bottom: 22px;
+    }
+
+    .footer-brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 8px;
+    }
+
+    .footer-brand img {
+      width: 38px;
+      height: 38px;
+      padding: 2px;
+    }
+
+    .footer-brand h3 {
+      font-size: 15px;
+      margin: 0;
+      line-height: 1.25;
+    }
+
+    .reg-badge {
+      font-size: 11.5px;
+      margin: 2px 0 0;
+    }
+
+    .footer-desc {
+      font-size: 12.5px;
+      line-height: 1.45;
+      margin: 0 0 8px;
+    }
+
+    .footer-address {
+      font-size: 12px;
+      line-height: 1.4;
+      margin: 0 0 5px;
+    }
+
+    .footer-col h4 {
+      font-size: 13px;
+      letter-spacing: 0.4px;
+      margin: 0 0 8px;
+    }
+
+    .mt-20 {
+      margin-top: 12px !important;
+    }
+
+    .footer-links li,
+    .footer-contact-list li {
+      margin-bottom: 4px;
+      font-size: 12.5px;
+      line-height: 1.35;
+    }
+
+    .footer-col p {
+      font-size: 12.5px;
+      line-height: 1.4;
+      margin: 0 0 3px;
+    }
+
+    .small-text {
+      font-size: 12px;
+      margin: 0 0 6px;
+    }
+
+    .newsletter-form {
+      gap: 6px;
+    }
+
+    .newsletter-form input {
+      padding: 7px 10px;
+      font-size: 12.5px;
+    }
+
+    .newsletter-form button {
+      padding: 7px 12px;
+      font-size: 12.5px;
+    }
+
+    .footer-bottom {
+      padding: 10px 0;
+      font-size: 12px;
+    }
+
+    /* ===================================
+       FLOATING CONTACT BUTTONS
+    =================================== */
+
+    .floating-contact {
+      position: fixed;
+      right: 22px;
+      bottom: 25px;
+      z-index: 99999;
+      display: flex;
+      flex-direction: column;
+      gap: 13px;
+    }
+
+    .floating-contact a {
+      width: 58px;
+      height: 58px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #ffffff;
+      text-decoration: none;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.25);
+      transition: transform 0.25s ease;
+    }
+
+    .floating-contact a:hover {
+      transform: scale(1.1);
+    }
+
+    .floating-contact svg {
+      width: 29px;
+      height: 29px;
+    }
+
+    .whatsapp-float {
+      background: #25D366;
+    }
+
+    .call-float {
+      background: #14532d;
+    }
+
+    /* ===================================
+       MOBILE RESPONSIVENESS
+    =================================== */
+
+    @media (max-width: 960px) {
+      .hero-grid,
+      .tax-banner,
+      .temple-box,
+      .footer-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .banner-header::before {
+        height: 115px;
+      }
+
+      .banner-header .nav-toggle {
+        display: block;
+      }
+
+      .banner-header .nav-links {
+        display: none;
+        flex-direction: column;
+        align-items: flex-end;
+        position: absolute;
+        top: 100%;
+        right: 0;
+        background: #14532d;
+        width: 190px;
+        padding: 10px;
+        gap: 6px;
+        box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+        border-radius: 0 0 6px 6px;
+      }
+
+      .banner-header .nav-links.open {
+        display: flex;
+      }
+
+      .banner-header .nav-links a {
+        font-size: 12px;
+        padding: 7px 10px;
+        width: 100%;
+        text-align: right;
+      }
+
+      .banner-header .nav-links a.nav-cta {
+        margin-left: 0;
+        text-align: center;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .floating-contact {
+        right: 14px;
+        bottom: 18px;
+        gap: 10px;
+      }
+
+      .floating-contact a {
+        width: 52px;
+        height: 52px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- TOP CONTACT BAR -->
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <div class="top-contact">
+        <span>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72"/>
+          </svg>
+          +91 72596 82396 / +91 96862 21901 / +91 94811 34802
+        </span>
+        <span>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+            <polyline points="22,6 12,13 2,6"/>
+          </svg>
+          info@spoorthidhamacharitabletrust.in
+        </span>
+      </div>
+      <div class="top-reg">
+        Reg. No.: 244A/2015-16, 157 • 80G Tax Exempt
+      </div>
+    </div>
+  </div>
+
+
+  <!-- BANNER HEADER (BANNER ON TOP, SMALL NAV ATTACHED DIRECTLY BELOW ON RIGHT) -->
+  <header class="site-header banner-header">
+
+    <!-- MAIN NAVIGATION -->
+    <nav class="main-nav" aria-label="Primary Navigation">
+      <div class="container nav-inner">
+
+        <button
+          class="nav-toggle"
+          aria-label="Toggle Menu"
+          aria-expanded="false"
+          onclick="
+            const menu = document.querySelector('.nav-links');
+            menu.classList.toggle('open');
+            this.setAttribute('aria-expanded', menu.classList.contains('open'));
+          ">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <div class="nav-links">
+          <a href="index.html" class="active">Home</a>
+          <a href="about.html">About</a>
+          <a href="gallery.html">Gallery</a>
+          <a href="contact.html">Contact</a>
+          <a href="donation.html" class="nav-cta">Donate Now</a>
+        </div>
+
+      </div>
+    </nav>
+
+  </header>
+
+
+  <!-- MAIN CONTENT -->
+  <main>
+
+    <!-- HERO SECTION -->
+    <section class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-media">
+          <img
+            src="assets/uploads/2023/12/Spoorthy-Dhama-Catalogue-1-1-4_page-0001-3.jpg"
+            alt="Spoorthidhama Charitable Trust Old Age Home and Children's Care Unit">
+          <div class="hero-badge">
+            <strong>Since 2015</strong>
+            Serving Destitute Elders &amp; Children
+          </div>
+        </div>
+
+        <div class="hero-content">
+          <span class="eyebrow">
+            Welcome to Spoorthidhama Charitable Trust (R)
+          </span>
+          <h1>
+            Bringing Dignity, Care &amp; Hope to Forgotten Lives
+          </h1>
+          <p>
+            Spoorthidhama Charitable Trust is a registered charitable
+            organization in Bangalore (Reg. No. 244A/2015-16, 157),
+            operating an old age home and children's care unit.
+            Founded by Mrs. Sharadhamba N.—a BA, LLB graduate with
+            over 30 years of social service experience—the trust
+            provides safe shelter, nutritious meals, medical care,
+            and education to abandoned seniors and underprivileged children.
+          </p>
+          <p>
+            Running entirely on the generosity of compassionate donors
+            without government funding, we currently care for elderly
+            residents and school-going children across our Bangalore
+            and Tumakuru branches.
+          </p>
+          <div class="hero-actions">
+            <a href="donation.html" class="btn btn-primary" data-open-qr>
+              Donate Now (80G Exempt)
+            </a>
+            <a href="about.html" class="btn btn-outline">
+              Read Our Story
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRUST IMPACT -->
+    <section class="stats-strip" aria-label="Trust Impact">
+      <div class="container stats-grid">
+        <div class="stat-item">
+          <h3>2015</h3>
+          <p>Year Established &amp; Registered</p>
+        </div>
+        <div class="stat-item">
+          <h3>10,000+</h3>
+          <p>Residents &amp; Children Supported</p>
+        </div>
+        <div class="stat-item">
+          <h3>2</h3>
+          <p>Branches (Bangalore &amp; Tumakuru)</p>
+        </div>
+        <div class="stat-item">
+          <h3>24×7</h3>
+          <p>Shelter, Care &amp; Medical Support</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 80G DONATION SECTION -->
+    <section class="section">
+      <div class="container">
+        <div class="tax-banner">
+          <div>
+            <span class="eyebrow">Tax-Deductible Giving</span>
+            <h2>
+              80G Tax Exemption Available on Donations Above ₹2,000
+            </h2>
+            <p>
+              Your contributions directly fund daily meals, medicines,
+              shelter rent, and school education for our residents.
+              Donations above Rs. 2,000 qualify for tax exemption
+              under Section 80G of the Income Tax Act.
+            </p>
+            <a href="donation.html" class="btn btn-secondary">
+              View Bank &amp; UPI Details
+            </a>
+          </div>
+          <div>
+            <img
+              src="assets/uploads/2023/12/80g-from-donations-Photo.jpg"
+              alt="Tax benefits under Section 80G from donations">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES SECTION -->
+    <section class="section section-cream">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">How We Serve</span>
+          <h2>Our Core Services &amp; Care Facilities</h2>
+          <p>
+            Comprehensive residential care designed to ensure safety,
+            comfort, health, and holistic well-being for both senior
+            citizens and children.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card">
+            <div class="service-icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
+                <polyline points="9 22 9 12 15 12 15 22"/>
+              </svg>
+            </div>
+            <h3>Senior-Friendly Infrastructure</h3>
+            <p>
+              Thoughtfully built for elderly residents with furnished
+              rooms, senior-friendly bathrooms, spacious corridors,
+              wheelchair and walker ramps, and reliable power backup.
+            </p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+              </svg>
+            </div>
+            <h3>24×7 Safety &amp; Security</h3>
+            <p>
+              Round-the-clock availability of dedicated caretakers,
+              continuous CCTV monitoring, guarded premises, and secure
+              boundary walls for complete peace of mind.
+            </p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M22 12h-4l-3 9L9 3l-3 9H2"/>
+              </svg>
+            </div>
+            <h3>Health &amp; Medical Assistance</h3>
+            <p>
+              Regular health check-ups, visiting doctors, trained
+              nursing staff, timely medication management,
+              rehabilitation programs, and prompt emergency treatment.
+            </p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="1" y="3" width="15" height="13"/>
+                <polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/>
+                <circle cx="5.5" cy="18.5" r="2.5"/>
+                <circle cx="18.5" cy="18.5" r="2.5"/>
+              </svg>
+            </div>
+            <h3>Emergency Ambulance Support</h3>
+            <p>
+              24×7 emergency ambulance coordination and hospital
+              transfer support to ensure immediate medical attention
+              whenever a resident requires urgent care.
+            </p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+              </svg>
+            </div>
+            <h3>Elderly Care &amp; Nutrition</h3>
+            <p>
+              24×7 male and female attendants, daily housekeeping
+              and laundry, nutritious diet plans, RO drinking water,
+              and compassionate personal care assistance.
+            </p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/>
+                <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/>
+              </svg>
+            </div>
+            <h3>Children's Care &amp; Education</h3>
+            <p>
+              Free schooling from 1st Standard to 2nd PUC alongside
+              yoga, meditation, cultural celebrations, games, books,
+              and holistic mentorship in a family environment.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- VISION AND MISSION -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Our Guiding Purpose</span>
+          <h2>Vision &amp; Mission</h2>
+        </div>
+
+        <div class="vm-grid">
+          <article class="vm-card">
+            <img src="assets/uploads/2023/12/vision.jpg" alt="Our Vision">
+            <h3>OUR VISION</h3>
+            <p>
+              “Our trust provides food and shelter to the needy people
+              in order to provide social security and make them live
+              confidently in the society.”
+            </p>
+          </article>
+
+          <article class="vm-card">
+            <img src="assets/uploads/2023/12/mission.jpg" alt="Our Mission">
+            <h3>OUR MISSION</h3>
+            <p>
+              “To work towards old age people as well as children’s
+              health, social security and take an initiation towards
+              them with care, love, and affection.”
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- TEMPLE AND LOCAL HERITAGE -->
+    <section class="section section-cream">
+      <div class="container">
+        <div class="temple-box">
+          <img
+            src="assets/uploads/2023/12/Kambada-narasimha-swamy-temple.jpg"
+            alt="Kammasandra Sri Kambada Lakshmi Narasimha Swamy Temple">
+          <div class="temple-content">
+            <span class="eyebrow">Local Heritage Landmark</span>
+            <h2>
+              Nearby Ancient Temple: Sri Kambada Lakshmi Narasimha Swamy
+            </h2>
+            <p>
+              Located near our Kammasandra ashram is the historic
+              Sri Lakshmi Narasimha Temple, an ancient shrine with
+              a heritage spanning over 4,000 years. According to
+              legend, the deity of Lord Narasimha is enshrined within
+              a sacred pillar (Kambha) adorned with a protective
+              kavacha. Conveniently accessible via Magadi Main Road
+              and close to Kamadhenu Kshetra, the temple lends a
+              serene spiritual atmosphere to our neighborhood.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+
+      <!-- ORGANIZATION DETAILS -->
+      <div class="footer-col">
+        <div class="footer-brand">
+          <img src="assets/uploads/2023/12/logo.png" alt="Spoorthidhama Logo">
+          <div>
+            <h3>Spoorthidhama Charitable Trust (R)</h3>
+            <p class="reg-badge">Reg. No.: 244A/2015-16, 157</p>
+          </div>
+        </div>
+
+        <p class="footer-desc">
+          Old Age Home and Children's Care Unit dedicated to rescuing
+          and rehabilitating destitute elderly and underprivileged
+          children with dignity, shelter, nutrition, and education.
+        </p>
+
+        <p class="footer-address">
+          <strong>Bangalore Branch:</strong>
+          Kammasandra, Dasanapura Hobli, Lakshmipura Post,
+          Magadi Main Road, Bangalore – 562162 (560100).
+        </p>
+
+        <p class="footer-address">
+          <strong>Tumkur Branch:</strong>
+          Kouthamaranahalli, Guluru Hobli, Haraluru Post,
+          Tumakuru Taluk &amp; District – 572104.
+        </p>
+      </div>
+
+      <!-- QUICK LINKS -->
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Our Trust</a></li>
+          <li><a href="gallery.html">Programs &amp; Gallery</a></li>
+          <li><a href="donation.html">Donate &amp; 80G Tax Benefits</a></li>
+          <li><a href="contact.html">Contact &amp; Location</a></li>
+        </ul>
+
+        <h4 class="mt-20">Visiting &amp; Working Hours</h4>
+        <p><strong>Days:</strong> Monday – Saturday</p>
+        <p><strong>Hours:</strong> 9:00 AM – 10:00 PM</p>
+      </div>
+
+      <!-- CONTACT DETAILS -->
+      <div class="footer-col">
+        <h4>Get In Touch</h4>
+        <ul class="footer-contact-list">
+          <li><a href="tel:+917259682396">+91 72596 82396</a></li>
+          <li><a href="tel:+919686221901">+91 96862 21901</a></li>
+          <li><a href="tel:+919481134802">+91 94811 34802</a></li>
+          <li><a href="mailto:info@spoorthidhamacharitabletrust.in">info@spoorthidhamacharitabletrust.in</a></li>
+          <li><a href="mailto:spoorthidhama.hobngtmk@gmail.com">spoorthidhama.hobngtmk@gmail.com</a></li>
+        </ul>
+
+        <h4 class="mt-20">Newsletter Updates</h4>
+        <p class="small-text">
+          Subscribe to receive updates on our activities
+          and shelter initiatives.
+        </p>
+
+        <form class="newsletter-form" action="mailto:info@spoorthidhamacharitabletrust.in" method="post" enctype="text/plain">
+          <input type="email" name="SubscriberEmail" placeholder="Enter your email" required>
+          <button type="submit">Subscribe</button>
+        </form>
+      </div>
+
+    </div>
+
+    <!-- COPYRIGHT -->
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <span>© 2026 Spoorthidhama Charitable Trust (R). All Rights Reserved.</span>
+        <span>Serving Elders &amp; Children Since 2015 • Bangalore &amp; Tumakuru</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- FLOATING WHATSAPP & CALL BUTTONS -->
+  <div class="floating-contact">
+    <a href="https://wa.me/917259682396" class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Chat with Spoorthidhama on WhatsApp" title="WhatsApp Us">
+      <svg viewBox="0 0 24 24" fill="currentColor">
+        <path d="M20.52 3.48A11.8 11.8 0 0 0 12.1 0C5.58 0 .27 5.3.27 11.83c0 2.08.54 4.11 1.57 5.9L.17 24l6.43-1.68a11.8 11.8 0 0 0 5.5 1.36h.01c6.52 0 11.83-5.3 11.83-11.83 0-3.16-1.23-6.13-3.42-8.37ZM12.1 21.68a9.8 9.8 0 0 1-4.99-1.36l-.36-.21-3.81 1 1.02-3.72-.24-.38a9.83 9.83 0 1 1 8.38 4.67Zm5.4-7.37c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.47-.88-.78-1.48-1.75-1.65-2.05-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.09 4.48.71.3 1.27.49 1.7.63.71.23 1.36.2 1.87.12.57-.08 1.76-.72 2.01-1.41.25-.69.25-1.29.17-1.41-.08-.13-.27-.2-.57-.35Z"/>
+      </svg>
+    </a>
+
+    <a href="tel:+917259682396" class="call-float" aria-label="Call Spoorthidhama" title="Call Us">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+      </svg>
+    </a>
+  </div>
+
+  <!-- FLOATING CENTER QR CODE MODAL -->
+  <div id="qrDonateModal" class="qr-modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="qrModalTitle" hidden>
+    <div class="qr-modal-card">
+      <button type="button" class="qr-modal-close" aria-label="Close QR Code">&times;</button>
+      <img src="assets/uploads/2024/06/Picture1.png" alt="Scan QR Code to Pay Spoorthidhama Charitable Trust">
+      <p id="qrModalTitle"><strong>Scan with any UPI App (GPay, PhonePe, Paytm, BHIM)</strong></p>
+      <p class="qr-modal-upi">UPI ID: <code>7259682396@kbl</code></p>
+      <a href="donation.html" class="qr-modal-link" data-bypass-qr="true">Open Full Bank &amp; 80G Donation Page</a>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const modal = document.getElementById('qrDonateModal');
+      if (!modal) return;
+      const closeBtn = modal.querySelector('.qr-modal-close');
+
+      function openQrModal(e) {
+        if (e) {
+          e.preventDefault();
+          e.stopPropagation();
+        }
+        modal.hidden = false;
+        modal.classList.add('open');
+      }
+
+      function closeQrModal() {
+        modal.classList.remove('open');
+        modal.hidden = true;
+      }
+
+      closeQrModal();
+
+      document.addEventListener('click', function (e) {
+        // Let navbar links and the full-page link inside the modal navigate normally
+        if (
+          e.target.closest('[data-bypass-qr]') ||
+          e.target.closest('#qrDonateModal') ||
+          e.target.closest('.main-nav, .nav-links, header nav')
+        ) {
+          return;
+        }
+
+        const trigger = e.target.closest('[data-open-qr], main a[href*="donation.html"], main a[href*="donate"]');
+        if (trigger) {
+          openQrModal(e);
+        }
+      });
+
+      if (closeBtn) {
+        closeBtn.addEventListener('click', closeQrModal);
+      }
+
+      modal.addEventListener('click', function (e) {
+        if (e.target === modal) {
+          closeQrModal();
+        }
+      });
+
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && !modal.hidden) {
+          closeQrModal();
+        }
+      });
+    })();
+  </script>
+
+</body>
+</html>
