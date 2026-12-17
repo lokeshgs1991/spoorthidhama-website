@@ -4,7 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Gallery &amp; Causes – Spoorthidhama Charitable Trust (R)</title>
-  <meta name="theme-color" content="#0b6e35">
+  <meta name="description" content="Explore welfare programs, daily ashram life, and moments from Spoorthidhama Charitable Trust (R) across Bangalore and Tumakuru.">
+  <meta name="theme-color" content="#14532d">
   <link rel="stylesheet" href="style.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -12,32 +13,18 @@
 </head>
 <body>
 
-  <!-- TOP CONTACT BAR -->
-  <div class="top-bar">
-    <div class="container top-bar-inner">
-      <div class="top-contact">
-        <span>
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72"/>
-          </svg>
-          +91 72596 82396 / +91 96862 21901 / +91 94811 34802
-        </span>
-        <span>
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
-            <polyline points="22,6 12,13 2,6"/>
-          </svg>
-          info@spoorthidhamacharitabletrust.in
-        </span>
-      </div>
-      <div class="top-reg">
-        Reg. No.: 244A/2015-16, 157 • 80G Tax Exempt
-      </div>
-    </div>
-  </div>
-
-  <!-- BANNER HEADER & COMPACT BOTTOM-RIGHT NAV -->
+  <!-- BANNER HEADER (SINGLE BANNER ON TOP, NAV ATTACHED DIRECTLY BELOW) -->
   <header class="site-header banner-header">
+
+    <!-- HEADER BANNER IMAGE -->
+    <div class="header-banner-wrap">
+      <img
+        src="assets/uploads/2023/12/banner.jpg"
+        alt="Spoorthidhama Charitable Trust (R) Banner"
+        class="header-banner-img">
+    </div>
+
+    <!-- MAIN NAVIGATION -->
     <nav class="main-nav" aria-label="Primary Navigation">
       <div class="container nav-inner">
         <button
@@ -63,6 +50,7 @@
         </div>
       </div>
     </nav>
+
   </header>
 
   <section class="page-banner">
@@ -239,13 +227,13 @@
   </div>
 
   <!-- FLOATING CENTER QR CODE MODAL -->
-  <div id="qrDonateModal" class="qr-modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="qrModalTitle" hidden style="position:fixed;inset:0;z-index:100000;display:none;align-items:center;justify-content:center;padding:20px;background:rgba(7,78,37,0.45);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);">
-    <div class="qr-modal-card" style="position:relative;width:100%;max-width:390px;background:#ffffff;border-radius:18px;padding:28px 24px 24px;box-shadow:0 24px 60px rgba(15,23,42,0.28);border:1px solid #e2e8f0;text-align:center;">
-      <button type="button" class="qr-modal-close" aria-label="Close QR Code" style="position:absolute;top:12px;right:12px;width:34px;height:34px;border:none;border-radius:50%;background:#f1f5f9;color:#1e293b;font-size:20px;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center;">&times;</button>
-      <img src="assets/uploads/2024/06/Picture1.png" alt="Scan QR Code to Pay Spoorthidhama Charitable Trust" style="max-width:230px;width:100%;height:auto;margin:0 auto 14px;border-radius:8px;display:block;">
-      <p id="qrModalTitle" style="margin:0;font-size:14px;line-height:1.5;color:#1e293b;"><strong>Scan with any UPI App (GPay, PhonePe, Paytm, BHIM)</strong></p>
-      <p class="qr-modal-upi" style="margin:6px 0 0;font-size:13.5px;color:#64748b;">UPI ID: <code>7259682396@kbl</code></p>
-      <a href="donation.html" class="qr-modal-link" data-bypass-qr="true" style="display:inline-block;margin-top:14px;font-size:12.5px;font-weight:600;color:#0b6e35;text-decoration:underline;">Open Full Bank &amp; 80G Donation Page</a>
+  <div id="qrDonateModal" class="qr-modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="qrModalTitle" hidden>
+    <div class="qr-modal-card">
+      <button type="button" class="qr-modal-close" aria-label="Close QR Code">&times;</button>
+      <img src="assets/uploads/2024/06/Picture1.png" alt="Scan QR Code to Pay Spoorthidhama Charitable Trust">
+      <p id="qrModalTitle"><strong>Scan with any UPI App (GPay, PhonePe, Paytm, BHIM)</strong></p>
+      <p class="qr-modal-upi">UPI ID: <code>7259682396@kbl</code></p>
+      <a href="donation.html" class="qr-modal-link" data-bypass-qr="true">Open Full Bank &amp; 80G Donation Page</a>
     </div>
   </div>
 
@@ -262,19 +250,16 @@
         }
         modal.hidden = false;
         modal.classList.add('open');
-        modal.style.display = 'flex';
       }
 
       function closeQrModal() {
         modal.classList.remove('open');
-        modal.style.display = 'none';
         modal.hidden = true;
       }
 
       closeQrModal();
 
       document.addEventListener('click', function (e) {
-        // Allow navbar links and the full-page link inside the modal to navigate normally
         if (
           e.target.closest('[data-bypass-qr]') ||
           e.target.closest('#qrDonateModal') ||
