@@ -19,7 +19,16 @@
 
   <style>
     /* ===================================
-       BANNER HEADER + ATTACHED BOTTOM-RIGHT NAV
+       GLOBAL OVERFLOW SAFETY
+    =================================== */
+
+    html, body {
+      overflow-x: hidden;
+      max-width: 100%;
+    }
+
+    /* ===================================
+       BANNER HEADER + ATTACHED NAV
     =================================== */
 
     .banner-header {
@@ -30,6 +39,22 @@
       z-index: 1000;
       display: block;
       min-height: 0;
+      overflow: visible;
+    }
+
+    .header-banner-wrap {
+      width: 100%;
+      background: #0b6e35;
+      overflow: hidden;
+    }
+
+    .header-banner-img {
+      display: block;
+      width: 100%;
+      max-width: 100%;
+      height: auto;
+      max-height: 220px;
+      object-fit: cover;
     }
 
     .banner-header .main-nav {
@@ -501,8 +526,30 @@
     }
 
     @media (max-width: 768px) {
-      .banner-header::before {
-        height: 115px;
+      .top-bar-inner {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 6px;
+        padding-top: 8px;
+        padding-bottom: 8px;
+      }
+
+      .top-contact {
+        flex-wrap: wrap;
+        gap: 6px 12px;
+        font-size: 12px;
+      }
+
+      .header-banner-img {
+        width: 100%;
+        height: auto;
+        max-height: none;
+        object-fit: contain;
+      }
+
+      .banner-header .nav-inner {
+        justify-content: flex-end;
+        min-height: 42px;
       }
 
       .banner-header .nav-toggle {
@@ -512,16 +559,18 @@
       .banner-header .nav-links {
         display: none;
         flex-direction: column;
-        align-items: flex-end;
+        align-items: stretch;
         position: absolute;
         top: 100%;
+        left: 0;
         right: 0;
+        width: 100%;
         background: #14532d;
-        width: 190px;
-        padding: 10px;
+        padding: 10px 16px 14px;
         gap: 6px;
-        box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
-        border-radius: 0 0 6px 6px;
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+        border-radius: 0 0 8px 8px;
+        z-index: 1001;
       }
 
       .banner-header .nav-links.open {
@@ -529,10 +578,9 @@
       }
 
       .banner-header .nav-links a {
-        font-size: 12px;
-        padding: 7px 10px;
-        width: 100%;
-        text-align: right;
+        font-size: 13px;
+        padding: 10px 12px;
+        text-align: left;
       }
 
       .banner-header .nav-links a.nav-cta {
@@ -583,8 +631,16 @@
   </div>
 
 
-  <!-- BANNER HEADER (BANNER ON TOP, SMALL NAV ATTACHED DIRECTLY BELOW ON RIGHT) -->
+  <!-- BANNER HEADER (BANNER ON TOP, SMALL NAV ATTACHED DIRECTLY BELOW) -->
   <header class="site-header banner-header">
+
+    <!-- HEADER BANNER IMAGE -->
+    <div class="header-banner-wrap">
+      <img
+        src="assets/uploads/2023/12/banner.jpg"
+        alt="Spoorthidhama Charitable Trust (R) Banner"
+        class="header-banner-img">
+    </div>
 
     <!-- MAIN NAVIGATION -->
     <nav class="main-nav" aria-label="Primary Navigation">
@@ -1017,7 +1073,6 @@
       closeQrModal();
 
       document.addEventListener('click', function (e) {
-        // Let navbar links and the full-page link inside the modal navigate normally
         if (
           e.target.closest('[data-bypass-qr]') ||
           e.target.closest('#qrDonateModal') ||
