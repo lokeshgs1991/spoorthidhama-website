@@ -28,6 +28,8 @@
 
 html {
   scroll-behavior: smooth;
+  overflow-x: hidden;
+  max-width: 100%;
 }
 
 body {
@@ -37,6 +39,8 @@ body {
   background-color: var(--bg-warm);
   line-height: 1.65;
   -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+  max-width: 100%;
 }
 
 img {
@@ -98,9 +102,10 @@ a {
   width: 100%;
   background: var(--primary-green-dark);
   box-shadow: var(--shadow-sm);
-  z-index: 100;
+  z-index: 1000;
   display: block;
   min-height: 0;
+  overflow: visible;
 }
 
 .banner-header::before {
@@ -110,6 +115,21 @@ a {
   height: 165px;
   background: #0b6db7 url('assets/uploads/2023/12/banner.jpg') no-repeat center center;
   background-size: cover;
+}
+
+.header-banner-wrap {
+  width: 100%;
+  background: var(--primary-green-dark);
+  overflow: hidden;
+}
+
+.header-banner-img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  max-height: 220px;
+  object-fit: cover;
 }
 
 .banner-header .main-nav {
@@ -1313,8 +1333,34 @@ a {
 }
 
 @media (max-width: 768px) {
+  .top-bar-inner {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+  }
+
+  .top-contact {
+    flex-wrap: wrap;
+    gap: 6px 12px;
+    font-size: 12px;
+  }
+
   .banner-header::before {
-    height: 115px;
+    height: auto;
+    aspect-ratio: 16 / 5;
+    min-height: 95px;
+    background-size: contain;
+    background-color: var(--primary-green-dark);
+  }
+
+  .header-banner-img {
+    max-height: none;
+    object-fit: contain;
+  }
+
+  .banner-header .nav-inner {
+    justify-content: flex-end;
+    min-height: 40px;
   }
 
   .banner-header .nav-toggle {
@@ -1324,16 +1370,18 @@ a {
   .banner-header .nav-links {
     display: none;
     flex-direction: column;
-    align-items: flex-end;
+    align-items: stretch;
     position: absolute;
     top: 100%;
+    left: 0;
     right: 0;
-    width: 195px;
-    padding: 10px;
+    width: 100%;
+    padding: 10px 16px 14px;
     gap: 6px;
     background: var(--primary-green-dark);
-    border-radius: var(--radius-sm);
+    border-radius: 0 0 var(--radius-sm) var(--radius-sm);
     box-shadow: var(--shadow-lg);
+    z-index: 1001;
   }
 
   .banner-header .nav-links.open {
@@ -1342,7 +1390,9 @@ a {
 
   .banner-header .nav-links a {
     width: 100%;
-    text-align: right;
+    text-align: left;
+    padding: 10px 12px;
+    font-size: 13px;
     text-shadow: none;
   }
 
