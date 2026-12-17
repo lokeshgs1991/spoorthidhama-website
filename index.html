@@ -28,13 +28,13 @@
     }
 
     /* ===================================
-       TOP NAVIGATION HEADER
+       BANNER HEADER + ATTACHED NAV
     =================================== */
 
     .banner-header {
       position: relative;
       width: 100%;
-      background: #14532d;
+      background: #074e25;
       box-shadow: 0 3px 15px rgba(0, 0, 0, 0.08);
       z-index: 1000;
       display: block;
@@ -42,18 +42,33 @@
       overflow: visible;
     }
 
+    .header-banner-wrap {
+      width: 100%;
+      background: #0b6db7;
+      overflow: hidden;
+    }
+
+    .header-banner-img {
+      display: block;
+      width: 100%;
+      max-width: 100%;
+      height: auto;
+      object-fit: contain;
+    }
+
     .banner-header .main-nav {
       width: 100%;
       background: #14532d;
       padding: 0;
       margin: 0;
+      border-top: 2px solid #fde047;
     }
 
     .banner-header .nav-inner {
       display: flex;
       justify-content: flex-end;
       align-items: center;
-      min-height: 44px;
+      min-height: 38px;
       position: relative;
     }
 
@@ -569,8 +584,18 @@
 
 <body>
 
-  <!-- TOP NAVIGATION HEADER -->
+  <!-- BANNER HEADER (SINGLE BANNER ON TOP, NAV ATTACHED DIRECTLY BELOW) -->
   <header class="site-header banner-header">
+
+    <!-- HEADER BANNER IMAGE -->
+    <div class="header-banner-wrap">
+      <img
+        src="assets/uploads/2023/12/banner.jpg"
+        alt="Spoorthidhama Charitable Trust (R) Banner"
+        class="header-banner-img">
+    </div>
+
+    <!-- MAIN NAVIGATION -->
     <nav class="main-nav" aria-label="Primary Navigation">
       <div class="container nav-inner">
 
@@ -598,6 +623,7 @@
 
       </div>
     </nav>
+
   </header>
 
 
